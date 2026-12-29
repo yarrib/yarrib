@@ -10,7 +10,7 @@ I turn ideas into systems. I'm comfortable solving problems, even vague ones. I 
 - **Developer tools:** CLIs and templates that make data teams faster
 
 #### Projects
-- [**dex**](https://github.com/yarrib/dex): a Rust CLI for scaffolding data projects (Python packages, Asset Bundles, agent projects) from templates teams can extend. New in [v0.7.0](https://github.com/yarrib/dex/releases/tag/v0.7.0): a durable agent template on DBOS. [Docs](https://yarrib.github.io/dex)
+- [**Espalier**](https://github.com/yarrib/espalier) (formerly dex): a Rust CLI that starts data projects (Python packages, Asset Bundles, agent projects) from templates teams can extend, then keeps them in line as the templates change. [Docs](https://yarrib.github.io/espalier/)
 - [**Beo Bakes**](https://beobakes.com): the website for a decorated-cookie business, built on Next.js and Sanity, plus a private AI design studio that plans cookie sets from the cutters and dyes on hand, searches past designs and drafts Instagram captions
 
 #### Certifications
